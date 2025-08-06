@@ -1,0 +1,3 @@
+# Ignore files for version control
+
+node_modules/

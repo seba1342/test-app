@@ -1,0 +1,17 @@
+{
+  "name": "mini-up",
+  "private": true,
+  "workspaces": [
+    "app/*"
+  ],
+  "scripts": {
+    "backend": "cd app/backend && rails s",
+    "frontend": "cd app/frontend && yarn run start",
+    "frontend-ios": "cd app/frontend && yarn run ios",
+    "dev": "concurrently \"yarn backend\" \"yarn frontend-ios\""
+  },
+  "devDependencies": {
+    "concurrently": "^7.0.0"
+  },
+  "dependencies": {}
+}

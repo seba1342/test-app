@@ -1,0 +1,8 @@
+# .mise.toml
+# This file defines the tool versions and environment for the project.
+
+[tools]
+"gem:rails" = "latest"
+ruby = "latest"
+yarn = "latest"
+node = "22"
